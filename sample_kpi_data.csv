@@ -1,0 +1,6 @@
+KPI,Current,Previous,Target,Unit
+SLA Compliance,92,87,95,%
+Ticket Backlog,420,510,350,count
+Average Resolution Time,18,15,12,hours
+Employee Feedback Score,4.1,3.8,4.2,/5
+Productivity Index,78,72,80,score
